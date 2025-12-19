@@ -1,0 +1,35 @@
+slam_toolbox:
+  ros__parameters:
+    # Mode
+    mode: mapping
+    
+    # Frames (TRÈS IMPORTANT)
+    map_frame: map
+    odom_frame: odom
+    base_frame: base_link
+    
+    # Topics
+    scan_topic: /scan
+    map_topic: /map
+    map_name: map
+    
+    # Publication
+    publish_visualization: true
+    publish_pose_graph: true
+    publish_map: true  # S'assurer que c'est true
+    
+    # Paramètres de la carte
+    resolution: 0.05
+    map_update_interval: 2.0
+    map_start_x: 0.0
+    map_start_y: 0.0
+    map_start_theta: 0.0
+    
+    # Algorithm
+    throttle_scans: 1
+    minimum_travel_distance: 0.1
+    minimum_travel_heading: 0.1
+    
+    # Loop closure
+    do_loop_closing: true
+    loop_search_distance: 10.0

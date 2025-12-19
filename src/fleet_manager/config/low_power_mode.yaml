@@ -1,0 +1,15 @@
+# ============================================
+# LOW POWER MODE – Économie d'énergie maximale
+# ============================================
+robot_simulator:
+  ros__parameters:
+    max_speed: 0.5
+    publish_rate: 0.25
+    battery_drain_rate: 0.2
+    low_battery_threshold: 20.0
+    critical_battery_threshold: 10.0
+
+fleet_monitor:
+  ros__parameters:
+    monitor_rate: 0.5
+    low_battery_fleet_threshold: 25.0

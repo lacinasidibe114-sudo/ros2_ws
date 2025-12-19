@@ -1,0 +1,9 @@
+robot_simulator:
+  ros__parameters:
+    publish_rate: 5.0
+    low_battery_threshold: 50.0
+    critical_battery_threshold: 30.0
+
+fleet_monitor:
+  ros__parameters:
+    monitor_rate: 5.0

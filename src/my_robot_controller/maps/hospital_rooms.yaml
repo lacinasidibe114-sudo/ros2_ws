@@ -1,0 +1,153 @@
+# Dimensions du monde (à mesurer)
+world:
+  width: 20.0    # en mètres (à adapter)
+  height: 20.0   # en mètres (à adapter)
+  resolution: 0.05  # résolution de la carte (m/pixel)
+
+# Salles de chirurgie (5 salles)
+rooms:
+  surgery_1:
+    name: "Salle Chirurgie 1"
+    type: "surgery"
+    position:  # Position du centre en mètres
+      x: -7.5
+      y: 7.5
+    dimensions:  # Dimensions en mètres
+      width: 5.0
+      height: 5.0
+    entrance:  # Position de l'entrée
+      x: -5.0
+      y: 6.0
+      width: 2.0  # Largeur de porte
+    
+  surgery_2:
+    name: "Salle Chirurgie 2"
+    type: "surgery"
+    position:
+      x: 0.0
+      y: 7.5
+    dimensions:
+      width: 5.0
+      height: 5.0
+    entrance:
+      x: 2.5
+      y: 6.0
+      width: 2.0
+  
+  surgery_3:
+    name: "Salle Chirurgie 3"
+    type: "surgery"
+    position:
+      x: 7.5
+      y: 7.5
+    dimensions:
+      width: 5.0
+      height: 5.0
+    entrance:
+      x: 10.0
+      y: 6.0
+      width: 2.0
+  
+  surgery_4:
+    name: "Salle Chirurgie 4"
+    type: "surgery"
+    position:
+      x: -7.5
+      y: -7.5
+    dimensions:
+      width: 5.0
+      height: 5.0
+    entrance:
+      x: -5.0
+      y: -6.0
+      width: 2.0
+  
+  surgery_5:
+    name: "Salle Chirurgie 5"
+    type: "surgery"
+    position:
+      x: 7.5
+      y: -7.5
+    dimensions:
+      width: 5.0
+      height: 5.0
+    entrance:
+      x: 10.0
+      y: -6.0
+      width: 2.0
+
+# Laboratoires (2 labos)
+  lab_1:
+    name: "Laboratoire 1"
+    type: "laboratory"
+    position:
+      x: -7.5
+      y: 0.0
+    dimensions:
+      width: 6.0
+      height: 4.0
+    entrance:
+      x: -6.0
+      y: 1.5
+      width: 2.0
+  
+  lab_2:
+    name: "Laboratoire 2"
+    type: "laboratory"
+    position:
+      x: 0.0
+      y: -7.5
+    dimensions:
+      width: 6.0
+      height: 4.0
+    entrance:
+      x: -1.0
+      y: -5.0
+      width: 2.0
+
+# Zones communes
+common_areas:
+  corridor:
+    name: "Couloir Principal"
+    type: "corridor"
+    bounds:  # Limites du couloir [x_min, x_max, y_min, y_max]
+      - -7.5
+      - 7.5
+      - -1.5
+      - 1.5
+  
+  reception:
+    name: "Réception"
+    type: "reception"
+    position:
+      x: -8.0
+      y: -9.0
+    dimensions:
+      width: 3.0
+      height: 1.0
+  
+  waiting_area:
+    name: "Salle d'Attente"
+    type: "waiting"
+    bounds:
+      - 4.0
+      - 10.0
+      - -10.0
+      - -8.0
+
+# Points d'intérêt
+waypoints:
+  reception_desk:
+    name: "Bureau Réception"
+    position: [-8.0, -9.0]
+    type: "service_point"
+  
+  surgery_entrance_1:
+    name: "Entrée Salle 1"
+    position: [-5.0, 6.0]
+    type: "door"
+  
+  lab_entrance_1:
+    name: "Entrée Lab 1"
+    position: [-6.0, 1.5]
+    type: "door"
